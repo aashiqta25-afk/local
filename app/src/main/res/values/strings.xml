@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name">CampusFit</string>
+    <string name="tab_today">Today</string>
+    <string name="tab_week">Week</string>
+    <string name="log_activity">Log activity</string>
+    <string name="water_today">Water today</string>
+    <string name="add_water">+250 mL</string>
+    <string name="undo">Undo</string>
+    <string name="clear_all_cd">Clear all data</string>
+    <string name="clear_all_title">Clear all CampusFit data?</string>
+    <string name="clear_all_message">This permanently deletes all logged activities and water entries on this device, and resets your daily goal to 30 minutes.</string>
+    <string name="clear_all_confirm">Clear all</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="edit_goal">Edit goal</string>
+    <string name="edit_goal_title">Daily active goal</string>
+    <string name="daily_goal_label">Minutes per day</string>
+    <string name="daily_goal_helper">Enter a whole number from 1 to 1440</string>
+    <string name="activity_duration_label">Duration (minutes)</string>
+    <string name="activity_duration_helper">Enter a whole number from 1 to 1440</string>
+    <string name="today_activity_heading">Today\'s activity</string>
+    <string name="empty_today_title">No activities yet</string>
+    <string name="empty_today_subtitle">Tap Log activity for a quick walk or session between lectures.</string>
+    <string name="empty_week_title">Your week is empty</string>
+    <string name="empty_week_subtitle">Log an activity on the Today tab to start tracking your last 7 days.</string>
+    <string name="no_entries_selected_day">No activities logged on this day.</string>
+    <string name="last_seven_days">Last 7 days</string>
+    <string name="weekly_total">Weekly total</string>
+    <string name="goal_reached">Goal reached</string>
+    <string name="activity_walking">Walking</string>
+    <string name="activity_cycling">Cycling</string>
+    <string name="activity_badminton">Badminton</string>
+    <string name="activity_gym">Gym</string>
+    <string name="activity_other">Other</string>
+</resources>
